@@ -1,1 +1,1 @@
-CircularRays allows you to create rays distributed by a user defined center.
+Create rays from a user defined center. The rays can be rotated per needs and the amount can be defined as well. Full numbers get entire rays, while fractions will create, like intended, one partly created ray in additions to the others.
