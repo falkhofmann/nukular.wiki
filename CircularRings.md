@@ -1,1 +1,1 @@
-CircularRings allows you to create rings with a user defined size and center.
+Creates rings from a user defined center. Color and size can be adjusted. 
