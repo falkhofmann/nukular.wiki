@@ -1,0 +1,1 @@
+This node adds colorfulness to less saturated areas while affecting already saturated areas less.
