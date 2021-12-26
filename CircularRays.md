@@ -1,0 +1,1 @@
+CircularRays allows you to create rays distributed by a user defined center.
