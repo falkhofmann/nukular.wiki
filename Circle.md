@@ -1,8 +1,10 @@
- Create a circle based on a user defined center point. Color and falloff can be adjusted.
+Create a circle based on a user defined center point. Color and falloff can be adjusted.
 
-- Controls
+Controls
+--------
 ![](images/controls_Circle.png)
 
-- Result
+Result
+------
 <img src="images/Circle.png" width="500">
 
