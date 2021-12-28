@@ -9,5 +9,6 @@ Draw:
 - [CircularRings](https://github.com/falkhofmann/nuke_plugins/wiki/CircularRings)
 
 Color:
+- [Kontrast](https://github.com/falkhofmann/nukular/wiki/Kontrast)
 - [Vibrant](https://github.com/falkhofmann/nuke_plugins/wiki/Vibrant)
 
